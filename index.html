@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jason Gibbs — AI-native builder connecting operations, technology, data, and design.">
+  <meta name="theme-color" content="#171512">
+  <title>Jason Gibbs — Pursuit Lookbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#lookbook">Skip to lookbook</a>
+  <header class="topbar">
+    <a class="wordmark" href="#top">PURSUIT <span>BY JASON GIBBS</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#lookbook">The Lookbook</a>
+      <a href="https://github.com/jasongibbs-ctrl" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="lookbook">
+    <section class="cover-wrap" id="top" aria-labelledby="cover-title">
+      <div class="cover">
+        <img class="cover-photo" src="./assets/jason-gibbs-cover.jpg" alt="Portrait of Jason Gibbs">
+        <div class="cover-shade"></div>
+        <div class="cover-topline"><span>INDEPENDENT THINKING. PRACTICAL BUILDING.</span><span>VOL. 01 / 2026</span></div>
+        <div class="cover-masthead" aria-hidden="true">PURSUIT</div>
+        <div class="cover-label">THE AI-NATIVE BUILDER LOOKBOOK</div>
+        <div class="cover-copy">
+          <p class="cover-kicker">BUILDER. &nbsp; PROBLEM SOLVER. &nbsp; FUTURE SHAPER.</p>
+          <h1 id="cover-title">The next<br><em>chapter.</em></h1>
+          <p class="cover-deck">Combining operations experience with AI, data, and design to build real solutions.</p>
+        </div>
+        <div class="cover-name"><span>JASON</span><strong>GIBBS</strong><small>AI NATIVE BUILDER · OPERATIONS · TECHNOLOGY · IMPACT</small></div>
+        <div class="cover-footer"><span>NEW IDEAS. REAL-WORLD SYSTEMS.</span><span>01 — PURSUIT LOOKBOOK</span></div>
+      </div>
+      <div class="cover-action">
+        <p>A portfolio, told as a story.</p>
+        <button class="primary-button" id="open-book" type="button">Open the lookbook <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="book-section" aria-label="Interactive portfolio lookbook">
+      <div class="book-heading">
+        <p class="eyebrow">THE PORTFOLIO</p>
+        <h2>Turn the page.</h2>
+        <p>Explore the work, thinking, and tools behind each build.</p>
+      </div>
+      <div class="book-shell" id="book-shell" aria-live="polite">
+        <div class="book-spread" id="book-spread">
+          <article class="book-page page-left" id="page-left"></article>
+          <article class="book-page page-right" id="page-right"></article>
+        </div>
+        <div class="book-controls">
+          <button class="text-button" id="prev-page" type="button" disabled>← Previous</button>
+          <span class="page-count" id="page-count">02 — 03</span>
+          <button class="text-button" id="next-page" type="button">Next spread →</button>
+        </div>
+      </div>
+      <p class="book-hint">Use the arrows to move through the lookbook.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>PURSUIT LOOKBOOK</span>
+    <span>JASON GIBBS · <span id="year"></span></span>
+    <a href="https://github.com/jasongibbs-ctrl" target="_blank" rel="noreferrer">CONNECT ↗</a>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>
