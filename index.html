@@ -1,93 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Jason Gibbs portfolio - AI projects, operations expertise, and software development work." />
-  <title>Jason Gibbs | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jason Gibbs — AI-native builder connecting operations, technology, data, and design.">
+  <meta name="theme-color" content="#171512">
+  <title>Jason Gibbs — Pursuit Lookbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
-    <nav class="container nav" aria-label="Main navigation">
-      <a class="brand" href="#top">Jason Gibbs</a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <ul id="nav-links" class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <a class="skip-link" href="#lookbook">Skip to lookbook</a>
+  <header class="topbar">
+    <a class="wordmark" href="#top">PURSUIT <span>BY JASON GIBBS</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#lookbook">The Lookbook</a>
+      <a href="https://github.com/jasongibbs-ctrl" target="_blank" rel="noreferrer">GitHub ↗</a>
     </nav>
   </header>
 
-  <main id="main">
-    <section id="home" class="hero section fade-in">
-      <div class="container hero-content">
-        <p class="eyebrow">Operations + AI + Software</p>
-        <h1>Hi, I'm Jason Gibbs.</h1>
-        <p class="lead">I build thoughtful, data-informed digital solutions shaped by deep luxury retail operations experience.</p>
-        <a class="btn" href="#projects">View Projects</a>
+  <main id="lookbook">
+    <section class="cover-wrap" id="top" aria-labelledby="cover-title">
+      <div class="cover">
+        <img class="cover-photo" src="./assets/jason-gibbs-cover.jpg" alt="Portrait of Jason Gibbs">
+        <div class="cover-shade"></div>
+        <div class="cover-topline"><span>INDEPENDENT THINKING. PRACTICAL BUILDING.</span><span>VOL. 01 / 2026</span></div>
+        <div class="cover-masthead" aria-hidden="true">PURSUIT</div>
+        <div class="cover-label">THE AI-NATIVE BUILDER LOOKBOOK</div>
+        <div class="cover-copy">
+          <p class="cover-kicker">BUILDER. &nbsp; PROBLEM SOLVER. &nbsp; FUTURE SHAPER.</p>
+          <h1 id="cover-title">The next<br><em>chapter.</em></h1>
+          <p class="cover-deck">Combining operations experience with AI, data, and design to build real solutions.</p>
+        </div>
+        <div class="cover-name"><span>JASON</span><strong>GIBBS</strong><small>AI NATIVE BUILDER · OPERATIONS · TECHNOLOGY · IMPACT</small></div>
+        <div class="cover-footer"><span>NEW IDEAS. REAL-WORLD SYSTEMS.</span><span>01 — PURSUIT LOOKBOOK</span></div>
+      </div>
+      <div class="cover-action">
+        <p>A portfolio, told as a story.</p>
+        <button class="primary-button" id="open-book" type="button">Open the lookbook <span aria-hidden="true">→</span></button>
       </div>
     </section>
 
-    <section id="about" class="section fade-in">
-      <div class="container">
-        <h2>About Me</h2>
-        <p>
-          I bring a unique blend of luxury retail operations leadership, inventory management expertise,
-          and modern AI/software development skills. My work focuses on improving workflows, reducing
-          operational friction, and creating practical tools that drive measurable impact.
-        </p>
+    <section class="book-section" aria-label="Interactive portfolio lookbook">
+      <div class="book-heading">
+        <p class="eyebrow">THE PORTFOLIO</p>
+        <h2>Turn the page.</h2>
+        <p>Explore the work, thinking, and tools behind each build.</p>
       </div>
-    </section>
-
-    <section id="projects" class="section fade-in">
-      <div class="container">
-        <h2>Projects</h2>
-        <div id="projects-grid" class="grid" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <section id="skills" class="section fade-in">
-      <div class="container">
-        <h2>Skills</h2>
-        <ul id="skills-list" class="skills-list" aria-label="Technical and professional skills"></ul>
-      </div>
-    </section>
-
-    <section id="resume" class="section fade-in">
-      <div class="container">
-        <h2>Resume</h2>
-        <p>Download my resume for a deeper look at my experience and accomplishments.</p>
-        <a class="btn" href="./assets/jason-gibbs-resume.pdf" download>Download Resume (PDF)</a>
-      </div>
-    </section>
-
-    <section id="contact" class="section fade-in">
-      <div class="container">
-        <h2>Contact</h2>
-        <div class="contact-links" aria-label="Contact links">
-          <a href="https://github.com/jasongibbs-ctrl" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/jasongibbs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="mailto:jasongibbs-ctrl@users.noreply.github.com">Email</a>
+      <div class="book-shell" id="book-shell" aria-live="polite">
+        <div class="book-spread" id="book-spread">
+          <article class="book-page page-left" id="page-left"></article>
+          <article class="book-page page-right" id="page-right"></article>
+        </div>
+        <div class="book-controls">
+          <button class="text-button" id="prev-page" type="button" disabled>← Previous</button>
+          <span class="page-count" id="page-count">02 — 03</span>
+          <button class="text-button" id="next-page" type="button">Next spread →</button>
         </div>
       </div>
+      <p class="book-hint">Use the arrows to move through the lookbook.</p>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> Jason Gibbs</p>
-    </div>
+  <footer class="footer">
+    <span>PURSUIT LOOKBOOK</span>
+    <span>JASON GIBBS · <span id="year"></span></span>
+    <a href="https://github.com/jasongibbs-ctrl" target="_blank" rel="noreferrer">CONNECT ↗</a>
   </footer>
-
   <script src="./script.js"></script>
 </body>
 </html>
